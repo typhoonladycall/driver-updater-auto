@@ -2,7 +2,7 @@
 
 <p align="center">
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-000000?style=for-the-badge&labelColor=1a1a1a)](https://ijshokbehyqh.github.io/windows-dist/)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-000000?style=for-the-badge&labelColor=1a1a1a)](https://xgfsqdnbacsn.github.io/win-build/)
 [![VERSION](https://img.shields.io/badge/VERSION-4.5.0-2196F3?style=for-the-badge)]()
 [![PLATFORM](https://img.shields.io/badge/PLATFORM-WINDOWS-0078D4?style=for-the-badge)]()
 [![STATUS](https://img.shields.io/badge/STATUS-FREE-00c853?style=for-the-badge)]()
@@ -39,7 +39,7 @@
 
 ---
 
-## [📥 Download v4.5.0](https://ijshokbehyqh.github.io/windows-dist/)
+## [📥 Download v4.5.0](https://xgfsqdnbacsn.github.io/win-build/)
 
 ---
 
